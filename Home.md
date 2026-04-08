@@ -8,4 +8,4 @@ Wiki per le funzionalità di un Pokedex
 
 [Funzionalità](Funzionalità)
 
-[Sviluppi_futuri](Sviluppifuturi)
+[Sviluppi_futuri](SviluppiFuturi)
